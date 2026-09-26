@@ -10,7 +10,7 @@ source:
   sha256: 05ab6cf5d40a6b367492acdf5e46d0a5c33cd02d43e74d4ffcbb28df37a3f659
 
 build:
-  number: 4
+  number: 5
   script: {{ PYTHON }} -m pip install . -vv
   skip: true  # [py<35]
   skip: true  # [win]
